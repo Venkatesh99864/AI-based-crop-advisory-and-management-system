@@ -1,0 +1,10 @@
+flask
+tensorflow
+scikit-learn
+numpy
+pandas
+requests
+pillow
+python-dotenv
+openai
+mlflow

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/BHARGAVI/Downloads/venky12345/mlruns/578123705571444611/24dec034b60f42d8beaf80b2863485af/artifacts
+end_time: 1763435748726
+entry_point_name: ''
+experiment_id: '578123705571444611'
+lifecycle_stage: active
+run_id: 24dec034b60f42d8beaf80b2863485af
+run_name: Disease_Detection
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763435748696
+status: 3
+tags: []
+user_id: BHARGAVI

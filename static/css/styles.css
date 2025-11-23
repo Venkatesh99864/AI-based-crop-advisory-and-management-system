@@ -1,0 +1,24 @@
+/* Background image helpers for templates
+   Place your images in `static/images/` (e.g. `dashboard-bg.jpg`, `sidebar-bg.jpg`).
+   The templates use the `app-bg` class on the <body> tag to apply a default page background.
+*/
+
+:root{
+  --bg-fallback: #f3f4f6; /* Tailwind gray-100 fallback */
+}
+
+.app-bg{
+  background-color: var(--bg-fallback);
+  background-image: url("/static/images/dashboard-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Page-specific helpers (assign these in the template body class list) */
+.dashboard-bg{ background-image: url("/static/images/dashboard-bg.jpg"); }
+.sidebar-bg{ background-image: url("/static/images/sidebar-bg.jpg"); }
+
+/* Utility: a semi-opaque overlay you can use to make content readable on busy backgrounds */
+.content-overlay{ background-color: rgba(255,255,255,0.85); }

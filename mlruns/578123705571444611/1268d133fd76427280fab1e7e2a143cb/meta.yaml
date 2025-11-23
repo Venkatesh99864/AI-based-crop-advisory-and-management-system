@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/BHARGAVI/Downloads/venky12345/mlruns/578123705571444611/1268d133fd76427280fab1e7e2a143cb/artifacts
+end_time: 1763438459768
+entry_point_name: ''
+experiment_id: '578123705571444611'
+lifecycle_stage: active
+run_id: 1268d133fd76427280fab1e7e2a143cb
+run_name: Crop_Prediction
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763438459738
+status: 3
+tags: []
+user_id: BHARGAVI

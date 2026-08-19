@@ -5,6 +5,13 @@ farmer friendly web application
 here is the link of bth models
 https://drive.google.com/drive/folders/18GU3ziS5UAVw4MMjMB6Pcd-igVN5sMlz?usp=sharing
 
+
+here is the link of website
+https://electric-motor-temperature-prediction-stbv.onrender.com
+
+
+
+
 Farmer Friendly App 
 
 A comprehensive, AI-powered agricultural assistant designed to empower farmers with data-driven decision-making.

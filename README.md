@@ -7,7 +7,7 @@ https://drive.google.com/drive/folders/18GU3ziS5UAVw4MMjMB6Pcd-igVN5sMlz?usp=sha
 
 
 here is the link of website
-https://electric-motor-temperature-prediction-stbv.onrender.com
+https://crop-app-5sly.onrender.com
 
 
 
